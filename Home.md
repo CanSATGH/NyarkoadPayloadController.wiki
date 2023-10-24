@@ -1,4 +1,4 @@
-# Installing Nyarkoa Payload Controller Board Definition Package In Arduino IDE
+# Nyarkoa Payload Controller Arduino Board Definition Package
 
 ## Maintainer
 
@@ -19,7 +19,7 @@
 
 3. **Additional Boards Manager URLs**:
    - In the Preferences dialog, find the "Additional Boards Manager URLs" field.
-   - Enter the URL: `https://github.com/CanSATGH/NyarkoadPayloadController/blob/master/Nyarkoa-Payload-0.0.1.zip?raw=true`
+   - Enter the URL: `https://github.com/CanSATGH/NyarkoadPayloadController/blob/master/package_nyarkoa_index.json`
 
 4. **Click OK** to save the preferences.
 
@@ -43,7 +43,7 @@
     - Write your code or open an example sketch.
     - Click the "Upload" button to upload your code to the new board.
 
-That's it! You've successfully added and configured `Nyarkoa CanSAT Boards` in the Arduino IDE. You can now program and upload code to `Nyarkoa CanSAT Boards`.
+That's it! You've successfully added and configured `Nyarkoa CanSAT Boards` in the Arduino IDE. You can now program and upload code to yNyarkoa CanSAT Boards.
 
 - [Download Nyarkoa Payload Controller Boards Definition Url](https://github.com/CanSATGH/NyarkoadPayloadController/blob/master/Nyarkoa-Payload-0.0.1.zip?raw=true)
 
