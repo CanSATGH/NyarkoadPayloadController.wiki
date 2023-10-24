@@ -1,4 +1,4 @@
-# Nyarkoa Payload Controller Arduino Board Definition Package
+# Installing Nyarkoa Payload Controller Arduino Board Definition Package
 
 ## Maintainer
 
